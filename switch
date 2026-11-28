@@ -3,31 +3,36 @@
 # Shows the output of every command
 set +x
 
+build_args=()
+if [[ ${2:-} == "local" ]]; then
+  build_args+=(--override-input nix-config "git+file:///home/gvolpe/workspace/nix-config")
+fi
+
 activate_hm() {
   result/activate
 }
 
 rebuild_niri_laptop() {
-  nom build .#homeConfigurations.niri-laptop.activationPackage
+  nom build .#homeConfigurations.niri-laptop.activationPackage "${build_args[@]}"
   activate_hm
 }
 
 rebuild_niri_desktop() {
-  nom build .#homeConfigurations.niri-desktop.activationPackage
+  nom build .#homeConfigurations.niri-desktop.activationPackage "${build_args[@]}"
   activate_hm
 }
 
 rebuild_nixos() {
   echo "> Switching to .#$HOSTNAME flake"
-  sudo nixos-rebuild switch --flake ".#$HOSTNAME"
+  sudo nixos-rebuild switch --flake ".#$HOSTNAME" "${build_args[@]}"
 }
 
 rebuild_xmod_vm() {
-  nixos-rebuild build-vm --flake .#xmod
+  nixos-rebuild build-vm --flake .#xmod "${build_args[@]}"
 }
 
 rebuild_live_iso() {
-  nix build .#nixosConfigurations.live.config.system.build.images.iso -L
+  nix build .#nixosConfigurations.live.config.system.build.images.iso -L "${build_args[@]}"
 }
 
 case $1 in
