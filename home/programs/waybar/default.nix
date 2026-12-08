@@ -13,7 +13,7 @@ in
 {
   home.packages = with pkgs; [
     gpu-usage-waybar # gpu usage plugin
-    nvtopPackages.amd # gpu status cli
+    nvtop # gpu status cli
     waycal # minimal calendar pop-up
   ];
 
