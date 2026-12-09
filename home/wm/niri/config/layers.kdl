@@ -98,3 +98,13 @@ layer-rule {
     match namespace="^wallpaper$"
     place-within-backdrop true
 }
+
+layer-rule {
+    match namespace="^skwd-paper-backdrop$"
+    place-within-backdrop true
+}
+
+layer-rule {
+    match namespace="^skwd-paper-stationary$"
+    place-within-backdrop true
+}

@@ -30,6 +30,7 @@
     "nurpkgs": "github:nix-community/NUR",
     "pedantix": "github:swarsel/pedantix",
     "rycee-nurpkgs": "gitlab:rycee/nur-expressions",
+    "skwd-wall": "github:liixini/skwd-wall/nix",
     "snitch": "github:karol-broda/snitch",
     "sunix": "github:gvolpe/sunix",
     "syncrain": "github:Atyzze/syncrain",
@@ -330,6 +331,15 @@
     "rev": "358306efa2fa10186c98a41d1bfe9ceeb8b1f4a5",
     "narHash": "sha256-jBRawOV6IFUgUfutWDzXuW8JSiSZTHPwAndRYkhDM5g=",
     "lastModified": 1796702573
+  },
+  "skwd-wall": {
+    "type": "github",
+    "owner": "liixini",
+    "repo": "skwd-wall",
+    "rev": "3f80b1922aa6674065970dc6b78fc948960e84d5",
+    "narHash": "sha256-iXWuCKOidcaAEg6sbnJRGrNfEPjNkcDYmoiW+YJZ74g=",
+    "lastModified": 1792102657,
+    "public": true
   },
   "snitch": {
     "type": "github",

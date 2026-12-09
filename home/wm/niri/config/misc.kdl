@@ -53,3 +53,8 @@ recent-windows {
         Mod+Shift+grave { previous-window scope="workspace"; }
     }
 }
+
+// -------- overview settings --------------
+overview {
+    workspace-shadow { off; }
+}

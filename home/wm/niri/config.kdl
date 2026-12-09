@@ -18,7 +18,8 @@ spawn-at-startup "blueman-applet"
 spawn-sh-at-startup "nm-applet --sm-disable --indicator"
 
 // wallpaper
-spawn-sh-at-startup "waypaper --restore"
+//spawn-sh-at-startup "waypaper --restore"
+spawn-at-startup "skwd-walld"
 
 // workspace apps
 spawn-sh-at-startup "kitty -d ~/workspace/nix-config --app-id='nitch' --hold 'nitch' &"

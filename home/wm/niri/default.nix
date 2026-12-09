@@ -64,6 +64,7 @@ let
     nsticky # niri sticky windows support
     pv # pipe viewer
     satty-shot # screenshots
+    skwd-wall # fancy wallpaper engine
     snitch # inspect network connections
     syncrain # matrix-like rain effects with NixOS logo
     tack # nix pins/locks management with flakes support

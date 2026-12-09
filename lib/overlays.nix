@@ -89,6 +89,7 @@ let
       p.tree-sitter-smithy
     ]);
 
+    skwd-wall = inputs.skwd-wall.packages.${system}.default;
     wl-party = inputs.wl-party.packages.${system}.default;
     wooz = inputs.wooz-flake.packages.${system}.default;
 

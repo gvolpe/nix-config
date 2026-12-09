@@ -199,6 +199,10 @@ type = "fetch"
 url = "gh:swarsel/pedantix"
 follows = { nixpkgs="nixpkgs" }
 
+[inputs.misc.skwd-wall]
+url = "github:liixini/skwd-wall/nix"
+follows = { nixpkgs="nixpkgs" }
+
 [inputs.misc.snitch]
 url = "gh:karol-broda/snitch"
 follows = { nixpkgs="nixpkgs" }

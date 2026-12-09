@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: EUPL-1.2
 # tack-managed resolver. delete this line to take ownership; tack will leave it alone afterwards.
-# tack-resolver: patched patchedDiff tag version signedBy groups archive defaultType nestedGroups topFollows public
+# tack-resolver: patched patchedDiff tag version signedBy groups archive defaultType nestedGroups topFollows public flakeInputs
 
 let
   inherit (builtins)
@@ -40,6 +40,7 @@ let
     stringLength
     substring
     tail
+    toFile
     trace
     warn
     ;
@@ -159,6 +160,9 @@ let
     publicKeys = null;
   };
 
+  # recursive NAR hash of an empty file (`file:///dev/null`), used for placeholder flake inputs
+  emptyFileHash = "sha256-d6xi4mKdjkX2JFicDIv5niSzpyI0m/Hnm8GGAIU04kY=";
+
   # fetchTarball ignores access-tokens, so prefer fetchTree when available, except
   # for the public pins tack update marks
   fetchLocked =
@@ -200,7 +204,12 @@ let
         inherit (locked) narHash;
       };
     in
-    if
+    if (locked.narHash or null) == emptyFileHash then
+      {
+        outPath = toFile "source" "";
+        inherit (locked) narHash;
+      }
+    else if
       builtins ? fetchTree && !(public && archiveUrl ? ${type} && locked ? rev && locked ? narHash)
     then
       builtins.fetchTree locked
@@ -258,6 +267,8 @@ let
   call =
     {
       overrides ? { },
+      # flake `outputs` args; non-placeholder inputs override same-named pins
+      flakeInputs ? { },
       resolverDir ? ./.,
       pkgs ? null,
       system ? builtins.currentSystem or null,
@@ -318,6 +329,13 @@ let
       inheritedOverrideMeta = inheritedPolicy.meta or { };
       inheritedOmitted = inheritedPolicy.omitted or [ ];
       inheritedOmitLayers = (inheritedPolicy.omit or { }).layers or [ ];
+      flakeCandidates = intersectAttrs allPins (
+        removeAttrs flakeInputs [
+          "self"
+          "tackOverrides"
+        ]
+      );
+      isPlaceholder = cand: cand == null || (cand.narHash or null) == emptyFileHash;
       pinOverrides = removeAttrs overrides [ "__tack_policy" ];
       forcedMode =
         let
@@ -1596,7 +1614,7 @@ let
         else
           inputNode sourceInfo;
 
-      nodes =
+      baseNodes =
         (mapAttrs (name: pin: loadPin { inherit name pin; }) declared)
         // listToAttrs (
           map (name: {
@@ -1604,17 +1622,29 @@ let
             value = autoPin name;
           }) autoNames
         )
-        // resolveFollows topFollows
+        // resolveFollows topFollows;
+
+      nodes =
+        baseNodes
+        // mapAttrs (
+          name: cand: if isPlaceholder cand then baseNodes.${name} else inputNode cand
+        ) flakeCandidates
         // mapAttrs (_: inputNode) pinOverrides;
 
       self = mapAttrs (_: node: node.value) nodes;
 
-      selfMeta = removeAttrs (
+      baseMeta =
         mapAttrs (name: _: pinMeta name) (removeAttrs self (attrNames pinOverrides ++ attrNames topFollows))
         // mapAttrs (_: target: {
           type = "follows";
           follows = target;
-        }) (removeAttrs topFollows (attrNames pinOverrides))
+        }) (removeAttrs topFollows (attrNames pinOverrides));
+
+      selfMeta = removeAttrs (
+        baseMeta
+        // mapAttrs (
+          name: cand: if isPlaceholder cand then baseMeta.${name} else { type = "flake"; }
+        ) flakeCandidates
         // mapAttrs (name: _: inheritedOverrideMeta.${name} or { type = "upstream"; }) pinOverrides
       ) inheritedOmitted;
     in
