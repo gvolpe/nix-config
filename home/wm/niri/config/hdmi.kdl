@@ -14,20 +14,24 @@ output "DP-1" {
     position x=0 y=0
 }
 
-// PNP(GWD) ARZOPA 2022110200001
+// Portable: PNP(GWD) ARZOPA 2022110200001 (not in use for now)
+
+// Output "Dell Inc. DELL SE2726D BMVDXF4" (DP-2)
+// Current mode: 2560x1440 @ 59.951 Hz (preferred)
 output "DP-2" {
-    mode "2560x1440@60.000"
+    mode "2560x1440@59.951"
 
     // You can use integer or fractional scale, for example use 1.5 for 150% scale.
-    scale 1
+    scale 1.25
 
     // Transform allows to rotate the output counter-clockwise, valid values are:
     // normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270.
     transform "normal"
 
-    position x=0 y=1440
+    // to set it below DP-1 use this value:
+    //position x=0 y=1440
     // to set it next to DP-1 use this value:
-    //position x=2560 y=0
+    position x=2560 y=0
     // also update the keybinds to use `move-window-to-monitor-left/right` instead of up/down.
 }
 
