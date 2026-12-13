@@ -35,6 +35,7 @@ let
       --config /dev/null \
       --daemonize \
       --command ${lib.escapeShellArg (toString lock-background)} \
+      --grace 5 \
       --indicator-radius ${toString config.hidpi.swaylock.ringsize} \
       --indicator-thickness ${toString config.hidpi.swaylock.ringthickness} \
       --ring-color ${colors.navy} \
