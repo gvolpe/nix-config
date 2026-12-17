@@ -19,9 +19,9 @@ let
       ];
     };
 
-  mkNiriHome = { hidpi, mut ? false }: mkHome {
+  mkNiriHome = { hidpi, modules ? [ ], mut ? false }: mkHome {
     inherit hidpi mut;
-    mods = [
+    mods = modules ++ [
       inputs.sunix.homeModules.default
       ../home/wm/niri
     ];
@@ -29,6 +29,19 @@ let
 in
 {
   niri = mkNiriHome { hidpi = true; mut = false; };
-  niri-desktop = mkNiriHome { hidpi = true; mut = true; };
+
+  niri-desktop = mkNiriHome {
+    hidpi = true;
+    mut = true;
+    modules = [
+      {
+        programs.ssh.settings."*" = {
+          IdentityFile = "~/.ssh/id_ed25519_aorus_2027";
+          IdentitiesOnly = true;
+        };
+      }
+    ];
+  };
+
   niri-laptop = mkNiriHome { hidpi = false; mut = true; };
 }
