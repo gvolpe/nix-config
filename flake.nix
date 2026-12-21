@@ -65,5 +65,7 @@
           inputs.agenix.packages.${system}.default
         ];
       };
+
+      formatter.${system} = pkgs.nixfmt;
     };
 }

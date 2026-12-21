@@ -26,11 +26,14 @@ let
   '';
 
   lockcmd-bin = pkgs.writeShellScriptBin "swaylock-cmd" ''
-    # Keep repeated idle, lid and manual lock requests on one locker.
+    # the grace period requires swaylock-sleep-watcher
+    export PATH="${lib.makeBinPath [ pkgs.swaylock-plugin ]}:$PATH"
+
+    # keep repeated idle, lid and manual lock requests on one locker
     exec 9>"$XDG_RUNTIME_DIR/swaylock-cmd.lock"
     ${pkgs.util-linux}/bin/flock --nonblock 9 || exit 0
 
-    # Return only after the compositor confirms the lock, including before sleep.
+    # return only after the compositor confirms the lock, including before sleep
     exec ${pkgs.swaylock-plugin}/bin/swaylock-plugin \
       --config /dev/null \
       --daemonize \
