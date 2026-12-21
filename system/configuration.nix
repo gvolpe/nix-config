@@ -55,13 +55,14 @@ in
     enableSSHSupport = true;
   };
 
-  # List services that you want to enable:
-
-  # Open ports in the firewall.
-  # networking.firewall.allowedTCPPorts = [ ... ];
-  # networking.firewall.allowedUDPPorts = [ ... ];
-  # Or disable the firewall altogether.
-  networking.firewall.enable = false;
+  networking.firewall = {
+    enable = true;
+    # allow ssh only through tailscale and from the LAN
+    interfaces.tailscale0.allowedTCPPorts = [ 22 ];
+    extraCommands = ''
+      iptables -A nixos-fw -p tcp -s 192.168.1.0/24 --dport 22 -j nixos-fw-accept
+    '';
+  };
 
   # Enable Docker support
   virtualisation = {
@@ -103,6 +104,7 @@ in
     # Enable the OpenSSH daemon.
     openssh = {
       enable = true;
+      openFirewall = false;
       allowSFTP = true;
     };
 

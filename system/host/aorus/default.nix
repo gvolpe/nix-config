@@ -50,7 +50,7 @@ in
 
   # tailscale
   services.tailscale = {
-    enable = false;
+    enable = true;
     useRoutingFeatures = "server";
     extraSetFlags = [ "--advertise-exit-node" ];
   };
