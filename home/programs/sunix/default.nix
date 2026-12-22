@@ -11,6 +11,7 @@
       nixosFlake = "aorus";
       showDemo = false;
       nixpkgsInput = "nix-config/nixpkgs";
+      nixpkgsOverride = "tack";
       nixpkgsUrl = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     };
   };

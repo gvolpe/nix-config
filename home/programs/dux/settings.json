@@ -205,10 +205,6 @@
       "islandNotch": false,
       "islandHomeLayout": [
         {
-          "id": "focusedWindow",
-          "enabled": false
-        },
-        {
           "id": "nowPlaying",
           "enabled": true
         },

@@ -382,9 +382,9 @@
     "type": "github",
     "owner": "gvolpe",
     "repo": "sunix",
-    "rev": "e090afc924be89964ec0f0f8e8c4ead67389d8ef",
-    "narHash": "sha256-gAP3320tNeee5AzCQRyEDv6m9H+ZtwlQ6FP4ON9XXYM=",
-    "lastModified": 1797961161,
+    "rev": "406fef5dd9ca4a0373d3458f30cba7ecc679a89b",
+    "narHash": "sha256-tGDuzlLgBuzxN3RKU9BrW5BIvHRyMeFdUJRmUsbO7/8=",
+    "lastModified": 1797975185,
     "public": true
   },
   "syncrain": {
