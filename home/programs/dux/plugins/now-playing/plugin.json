@@ -1,0 +1,10 @@
+{
+  "id": "nowPlaying",
+  "name": "Now Playing",
+  "description": "Artist and song title without playback controls",
+  "version": "1.0.0",
+  "author": "gvolpe",
+  "type": "widget",
+  "component": "./NowPlaying.qml",
+  "icon": "music_note"
+}

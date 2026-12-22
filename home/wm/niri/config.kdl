@@ -14,8 +14,8 @@ include "config/workspaces.kdl"
 include "config/layers.kdl"
 
 // systray apps
-spawn-at-startup "blueman-applet"
-spawn-sh-at-startup "nm-applet --sm-disable --indicator"
+//spawn-at-startup "blueman-applet"
+//spawn-sh-at-startup "nm-applet --sm-disable --indicator"
 
 // wallpaper
 //spawn-sh-at-startup "waypaper --restore"

@@ -23,7 +23,11 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+Return hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
-    Mod+P repeat=false hotkey-overlay-title="Launcher: vicinae" { spawn-sh "vicinae toggle"; }
+
+    // Launcher
+    Mod+E repeat=false hotkey-overlay-title="Emoji picker" { spawn-sh "dms ipc call emojiPicker toggle"; }
+    Mod+P repeat=false hotkey-overlay-title="Launcher: spotlight" { spawn-sh "dms ipc call spotlight toggle"; }
+    //Mod+P repeat=false hotkey-overlay-title="Launcher: vicinae" { spawn-sh "vicinae toggle"; }
     //Mod+P hotkey-overlay-title="Launcher: fuzzel" { spawn-sh "fuzzel -p '  '"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock-cmd"; }
 
@@ -31,12 +35,16 @@ binds {
     //Mod+T repeat=false hotkey-overlay-title="Transcribe text" { spawn-sh "handy --toggle-transcription"; }
 
     // software updates for nix
-    Mod+U hotkey-overlay-title="Software Updates for Nix (SUNix)" { spawn-sh "sunix"; }
+    Mod+U hotkey-overlay-title="Software Updates for Nix (SUNix)" { spawn-sh "dms ipc call island toggle sunix"; }
+
+    // Media player info
+    Mod+M repeat=false hotkey-overlay-title="Media player widget" { spawn-sh "dms ipc call island toggle media"; }
+    Mod+W repeat=false hotkey-overlay-title="Media player widget" { spawn-sh "dms ipc call island toggle weather"; }
 
     // moving wallpapers
     Mod+Ctrl+E hotkey-overlay-title="skwd-wall: wallpaper engine" { spawn-sh "skwd-wall-v2"; }
-    Mod+Ctrl+P hotkey-overlay-title="MPV Paper toggle" { spawn-sh "mpvpaper-toggle"; }
-    Mod+Ctrl+W hotkey-overlay-title="Hyprlax toggle" { spawn-sh "hyprlax-toggle"; }
+    //Mod+Ctrl+P hotkey-overlay-title="MPV Paper toggle" { spawn-sh "mpvpaper-toggle"; }
+    //Mod+Ctrl+W hotkey-overlay-title="Hyprlax toggle" { spawn-sh "hyprlax-toggle"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.
@@ -66,7 +74,8 @@ binds {
     // or do a four-finger swipe up on a touchpad.
     Mod+O repeat=false { toggle-overview; }
 
-    Mod+N repeat=false hotkey-overlay-title="Open Notifications Center Panel" { spawn-sh "swaync-client -t -sw"; }
+    Mod+N repeat=false hotkey-overlay-title="Open Notifications Panel" { spawn-sh "dms ipc call notifications toggle"; }
+    //Mod+N repeat=false hotkey-overlay-title="Open Notifications Center Panel" { spawn-sh "swaync-client -t -sw"; }
 
     Mod+Ctrl+Q hotkey-overlay-title="Kill unresponsive window" {
       spawn-sh "kill -9 $(niri msg -j windows | jq '.[] | select(.is_focused == true)' | jq .pid)";
@@ -240,7 +249,7 @@ binds {
     // Toggle tabbed column display mode.
     // Windows in this column will appear as vertical tabs,
     // rather than stacked on top of each other.
-    Mod+W { toggle-column-tabbed-display; }
+    //Mod+W { toggle-column-tabbed-display; }
 
     // Actions to switch layouts.
     // Note: if you uncomment these, make sure you do NOT have

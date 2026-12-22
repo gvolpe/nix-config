@@ -19,13 +19,12 @@ in
       enable = true;
       package = pkgs.niri;
     };
-    wshowkeys = {
-      enable = true;
-      package = pkgs.wshowkeys-mao;
-    };
   };
 
   security.pam.services.swaylock-plugin = { };
+
+  # dux-shell's screenkey plugin reads keyboard events from /dev/input
+  users.users.gvolpe.extraGroups = [ "input" ];
 
   # tty service config
   systemd.services.greetd.serviceConfig = {

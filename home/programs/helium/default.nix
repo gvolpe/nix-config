@@ -20,19 +20,22 @@
 
   xdg.mimeApps = {
     defaultApplications = {
-      "application/x-extension-htm" = "helium.desktop";
-      "application/x-extension-html" = "helium.desktop";
-      "application/x-extension-shtml" = "helium.desktop";
-      "application/x-extension-xht" = "helium.desktop";
-      "application/x-extension-xhtml" = "helium.desktop";
-      "application/xhtml+xml" = "helium.desktop";
-      "text/html" = "helium.desktop";
-      "text/xml" = "helium.desktop";
-      "x-scheme-handler/chrome" = "helium.desktop";
-      "x-scheme-handler/http" = "helium.desktop";
-      "x-scheme-handler/https" = "helium.desktop";
+      "application/x-extension-htm" = "helium-browser.desktop";
+      "application/x-extension-html" = "helium-browser.desktop";
+      "application/x-extension-shtml" = "helium-browser.desktop";
+      "application/x-extension-xht" = "helium-browser.desktop";
+      "application/x-extension-xhtml" = "helium-browser.desktop";
+      "application/xhtml+xml" = "helium-browser.desktop";
+      "text/html" = "helium-browser.desktop";
+      "text/xml" = "helium-browser.desktop";
+      "x-scheme-handler/chrome" = "helium-browser.desktop";
+      "x-scheme-handler/http" = "helium-browser.desktop";
+      "x-scheme-handler/https" = "helium-browser.desktop";
     } // # unrelated to helium, needs a refactor
     {
+      "inode/directory" = "nemo.desktop";
+      "x-scheme-handler/file" = "nemo.desktop";
+      "x-scheme-handler/sftp" = "nemo.desktop";
       "application/pdf" = "org.pwmt.zathura-pdf-mupdf.desktop";
       "image/jpeg" = "org.gnome.Loupe.desktop";
       "image/png" = "org.gnome.Loupe.desktop";

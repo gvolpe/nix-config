@@ -3,6 +3,9 @@
     "agenix": "github:ryantm/agenix",
     "determinate-nix": "https://flakehub.com/f/DeterminateSystems/nix-src/*",
     "dots": "github:gvolpe/dots",
+    "dux": "github:duxlabs-dev/dux-shell/stable",
+    "dux-island": "git+https://tangled.org/gvolpe.com/dux-island",
+    "dux-plugin-registry": "github:duxlabs-dev/dux-plugin-registry",
     "fish-bobthefish-theme": "github:gvolpe/theme-bobthefish",
     "fish-keytool-completions": "github:ckipp01/keytool-fish-completions",
     "flake-parts": "github:hercules-ci/flake-parts",
@@ -40,8 +43,7 @@
     "treefmt-nix": "github:numtide/treefmt-nix",
     "waycal": "github:forrestknight/waycal",
     "wl-party": "github:kjvdven/wl-party",
-    "wooz-flake": "github:negrel/wooz",
-    "wshowkeys": "github:DreamMaoMao/wshowkeys"
+    "wooz-flake": "github:negrel/wooz"
   },
   "agenix": {
     "type": "github",
@@ -65,6 +67,32 @@
     "rev": "eb63362e4e928dca2b118972464e7384b8347bec",
     "narHash": "sha256-9tLuhjKVp3efMxLX4Wos3a721yylgbHCzg+V83FbO1E=",
     "lastModified": 1790151964,
+    "public": true
+  },
+  "dux": {
+    "type": "github",
+    "owner": "duxlabs-dev",
+    "repo": "dux-shell",
+    "rev": "52f8e6d44ec9b71078787df55e31fa548709e003",
+    "narHash": "sha256-fZ/ghRDW7DhYP9y4jI8hvlNP8E4q0AAnp2XG+VDycrc=",
+    "lastModified": 1797622960,
+    "public": true
+  },
+  "dux-island": {
+    "type": "git",
+    "url": "https://tangled.org/gvolpe.com/dux-island",
+    "ref": "HEAD",
+    "rev": "c4c9aafe509d0f83b1ac384ceb2792c31cd2ab53",
+    "narHash": "sha256-nqKvwROc/i3EngmreaIif9Wk3+6MQxjV8vP5PoaGMYA=",
+    "lastModified": 1797962414
+  },
+  "dux-plugin-registry": {
+    "type": "github",
+    "owner": "duxlabs-dev",
+    "repo": "dux-plugin-registry",
+    "rev": "672d7dcb9e5cb623ebd3c0186181082c650882fa",
+    "narHash": "sha256-w+fmuFV3YJ8eU90T6l0UEY2x1A8zSCGo/DD6cSJd1ck=",
+    "lastModified": 1797915485,
     "public": true
   },
   "fish-bobthefish-theme": {
@@ -354,9 +382,9 @@
     "type": "github",
     "owner": "gvolpe",
     "repo": "sunix",
-    "rev": "dea33b7936738ce20e557b695b8714d7743ddd07",
-    "narHash": "sha256-UrQi0sHdKDYl0zJoDTaIwCJLPn9IVC68XBCJrCDOp5M=",
-    "lastModified": 1796743635,
+    "rev": "e090afc924be89964ec0f0f8e8c4ead67389d8ef",
+    "narHash": "sha256-gAP3320tNeee5AzCQRyEDv6m9H+ZtwlQ6FP4ON9XXYM=",
+    "lastModified": 1797961161,
     "public": true
   },
   "syncrain": {
@@ -437,19 +465,6 @@
     "rev": "24e2856bf2cc13810f00971ae143973840555321",
     "narHash": "sha256-Zf/Ia+vI2Ap1+JKf0Bal7qRbxQJphBoe+flYID8/g9A=",
     "lastModified": 1766855531,
-    "public": true
-  },
-  "wshowkeys": {
-    "type": "github",
-    "owner": "DreamMaoMao",
-    "repo": "wshowkeys",
-    "rev": "35d70762ab9af4ea301853e79b3b925d5fe9e920",
-    "narHash": "sha256-8upkB3179A8wP5Hph0EanE0VuIxe7VsmsqzcRaOq5y0=",
-    "lastModified": 1785224811,
-    "archive": {
-      "hash": "sha256-DmNN7rWexdjzDIeRCHoeHyZAjRJUo92TXKOQ0853J+s=",
-      "outHash": "sha256-uuWzJ8LkTz2rgYCfi/gRlmzJ9pAIDkxu8EVjfml+WRM="
-    },
     "public": true
   }
 }

@@ -23,6 +23,23 @@ An incredible scrollable-tiling Wayland compositor.
 | Type           | Program      |
 | :------------- | :----------: |
 | Editor         | [NeoVim](https://neovim.io/) |
+| Window Manager | [Niri](https://github.com/niri-wm/niri) |
+| Desktop Shell  | [Dux Shell](https://duxlabs.dev/docs/dms/overview) |
+| Shell          | [Fish](https://fishshell.com/) |
+| Terminal       | [Kitty](https://sw.kovidgoyal.net/kitty) |
+| File Manager   | [Nemo](https://github.com/linuxmint/nemo) |
+| GTK Theme      | [Juno Ocean](https://github.com/EliverLara/Juno) |
+| GTK Icon Theme | [Beauty Line](https://www.gnome-look.org/p/1425426/) |
+| Terminal Font  | [JetBrainsMono](https://www.jetbrains.com/lp/mono/) |
+
+</details>
+
+<details>
+<summary>Previous Environment details</summary>
+
+| Type           | Program      |
+| :------------- | :----------: |
+| Editor         | [NeoVim](https://neovim.io/) |
 | Launcher       | [Fuzzel](https://codeberg.org/dnkl/fuzzel) - [Vicinae](https://github.com/vicinaehq/vicinae) |
 | Shell          | [Fish](https://fishshell.com/) |
 | Status Bar     | [Waybar](https://github.com/Alexays/Waybar) |

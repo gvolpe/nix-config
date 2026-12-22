@@ -100,8 +100,9 @@ let
     };
 
     sources = {
+      dux-catppuccin = "${inputs.dux-plugin-registry}/themes/catppuccin";
       inherit (inputs) _meta determinate-nix gh-md-toc metals-zed nord-tmux
-      nirimation niri-shaders tree-sitter-scala pedantix waycal wshowkeys;
+      nirimation niri-shaders tree-sitter-scala pedantix waycal;
     };
   };
 in
@@ -121,5 +122,4 @@ in
   (import ../home/overlays/sway-audio-idle-inhibit)
   (import ../home/overlays/scripts)
   (import ../home/overlays/waycal)
-  (import ../home/overlays/wshowkeys)
 ]

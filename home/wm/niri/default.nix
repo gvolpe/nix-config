@@ -100,20 +100,16 @@ in
     ../../shared
     ../../programs/atuin
     ../../programs/cava
-    ../../programs/fuzzel
+    ../../programs/dux
     ../../programs/gram
     ../../programs/helium
     ../../programs/jujutsu
     ../../programs/kitty
     ../../programs/sunix
-    ../../programs/waybar
     ../../programs/waypaper
-    ../../programs/wlogout
     ../../programs/wl-party
     ../../programs/yazi
     ../../services/swayidle
-    ../../services/swaync
-    ../../services/vicinae
     ./systemd.nix
   ];
 

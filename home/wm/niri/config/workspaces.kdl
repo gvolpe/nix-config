@@ -1,7 +1,7 @@
 workspace "web" {
   layout {
     focus-ring {
-        width 5
+        width 3
         active-gradient from="#62BAF5" to="#8962F5" angle=45 relative-to="workspace-view"
     }
   }
@@ -10,19 +10,26 @@ workspace "web" {
 workspace "nix" {
   layout {
     focus-ring {
-        width 5
+        width 3
         active-gradient from="#f00f" to="#0f05" angle=45 in="oklch longer hue"
     }
   }
 }
 
-workspace "dev"
+workspace "dev" {
+  layout {
+    focus-ring {
+        width 3
+        active-gradient from="#62BAF5" to="#8962F5" angle=45 relative-to="workspace-view"
+    }
+  }
+}
 
 workspace "chat" {
   layout {
     focus-ring {
-        width 5
-        active-color "#6A44B2"
+        width 3
+        active-gradient from="#62BAF5" to="#8962F5" angle=45 relative-to="workspace-view"
     }
   }
 }
@@ -30,11 +37,19 @@ workspace "chat" {
 workspace "work" {
   layout {
     focus-ring {
-        width 5
-        active-color "#6A44B2"
+        width 3
+        active-gradient from="#62BAF5" to="#8962F5" angle=45 relative-to="workspace-view"
     }
   }
 }
 
-workspace "mon"
+workspace "mon" {
+  layout {
+    focus-ring {
+        width 3
+        active-gradient from="#62BAF5" to="#8962F5" angle=45 relative-to="workspace-view"
+    }
+  }
+}
+
 workspace "scratch"
