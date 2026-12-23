@@ -6,13 +6,17 @@
     settings = {
       dixBinary = "${pkgs.dix}/bin/dix";
       enableBuildPlans = true;
-      flakeDir = "$HOME/workspace/sxm-flake";
-      homeFlake = "niri-desktop";
-      nixosFlake = "aorus";
-      showDemo = false;
-      nixpkgsInput = "nix-config/nixpkgs";
-      nixpkgsOverride = "tack";
-      nixpkgsUrl = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
+      flakes = {
+        dir = "$HOME/workspace/sxm-flake";
+        home = "niri-desktop";
+        nixos = "aorus";
+      };
+      nixpkgs = {
+        input = "nix-config/nixpkgs";
+        override = "tack";
+        url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
+      };
+      style.theme = "dux";
     };
   };
 }

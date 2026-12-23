@@ -374,9 +374,9 @@
     "type": "git",
     "url": "https://tangled.org/gvolpe.com/sunix",
     "ref": "HEAD",
-    "rev": "6155adc22aa5bc398a4bab1208429e479c1b311e",
-    "narHash": "sha256-0nP/GP06kBUjiQ3Zh9YwSFHQ0FtSwpRToIwhtGNdAQA=",
-    "lastModified": 1798021367
+    "rev": "b4b9d49506e1d5000c8a9bb692673ebd4974cae2",
+    "narHash": "sha256-FiZqiLiEf3FdIp+KURJuMGJgA78FaU1vyHKiemxBx5s=",
+    "lastModified": 1798045869
   },
   "sunix-dux-island": {
     "type": "git",
