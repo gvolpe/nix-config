@@ -1,6 +1,8 @@
 { config, lib, pkgs, ... }:
 
 {
+  imports = [ ./neovim-title.nix ];
+
   home.packages = with pkgs; [
     amdgpu_top # required by amdGpuMonitor
     evtest # required by screenkey

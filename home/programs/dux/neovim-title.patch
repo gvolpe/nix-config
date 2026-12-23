@@ -1,0 +1,72 @@
+--- a/Modules/DBar/Widgets/FocusedApp.qml
++++ b/Modules/DBar/Widgets/FocusedApp.qml
+@@ -28,6 +28,11 @@
+     readonly property real effectiveHorizontalInnerWidth: Math.max(0, effectiveHorizontalWidth - horizontalPadding * 2)
+     property var activeWindow: null
+     property var activeDesktopEntry: null
++    // vim is aliased to Neovim in this configuration; match its shell title too.
++    readonly property bool terminalNeovim: activeWindow?.appId === "kitty" && /^(?:mnw|nvim|vim)(?:\s|$)/.test(activeWindow?.title ?? "")
++    readonly property string displayAppId: terminalNeovim ? "nvim" : (activeWindow?.appId ?? "")
++    readonly property string displayAppName: terminalNeovim ? "Neovim" : (activeWindow?.appId ? Paths.getAppName(activeWindow.appId, activeDesktopEntry) : "")
++    readonly property string displayTitle: terminalNeovim ? activeWindow.title.replace(/^(?:mnw|nvim|vim)\s*/, "") : (activeWindow?.title ?? "")
+     readonly property string coreIcon: AppSearchService.windowIcon(activeWindow?.appId, activeWindow)
+     property bool isHovered: isMouseHovered
+
+@@ -148,7 +153,7 @@
+                 source: {
+                     if (!activeWindow || !activeWindow.appId)
+                         return "";
+-                    return IconThemeService.bareIcon(root.coreIcon || Paths.getAppIcon(activeWindow.appId, activeDesktopEntry));
++                    return IconThemeService.bareIcon(root.coreIcon || Paths.getAppIcon(root.displayAppId, root.terminalNeovim ? null : activeDesktopEntry));
+                 }
+                 smooth: true
+                 mipmap: true
+@@ -177,7 +182,7 @@
+                 text: {
+                     if (!activeWindow || !activeWindow.appId)
+                         return "?";
+-                    const appName = Paths.getAppName(activeWindow.appId, activeDesktopEntry);
++                    const appName = root.displayAppName;
+                     return appName.charAt(0).toUpperCase();
+                 }
+                 font.pixelSize: 10
+@@ -208,7 +213,7 @@
+                         source: {
+                             if (!activeWindow || !activeWindow.appId)
+                                 return "";
+-                            return IconThemeService.bareIcon(root.coreIcon || Paths.getAppIcon(activeWindow.appId, activeDesktopEntry));
++                            return IconThemeService.bareIcon(root.coreIcon || Paths.getAppIcon(root.displayAppId, root.terminalNeovim ? null : activeDesktopEntry));
+                         }
+                         smooth: true
+                         mipmap: true
+@@ -240,7 +245,7 @@
+                                 return I18n.tr("Focused window", "Placeholder label for the focused window bar widget while editing the bar");
+                             if (!root.showAppName || !activeWindow || !activeWindow.appId)
+                                 return "";
+-                            return Paths.getAppName(activeWindow.appId, activeDesktopEntry);
++                            return root.displayAppName;
+                         }
+                         font.pixelSize: root.textSize
+                         color: root.contentColor
+@@ -269,8 +274,8 @@
+                     StyledText {
+                         id: titleText
+                         text: {
+-                            const title = activeWindow?.title ?? "";
+-                            const appName = activeWindow?.appId ? Paths.getAppName(activeWindow.appId, activeDesktopEntry) : "";
++                            const title = root.displayTitle;
++                            const appName = root.displayAppName;
+                             if (!root.showWindowTitle)
+                                 return appName ? "" : title;
+                             const stripped = appName && title.endsWith(appName) ? title.substring(0, title.length - appName.length).replace(/ (-|—) $/, "") : title;
+@@ -336,8 +341,8 @@
+         text: {
+             if (!root.isVerticalOrientation || !root.activeWindow?.appId)
+                 return "";
+-            const appName = Paths.getAppName(root.activeWindow.appId, root.activeDesktopEntry);
+-            const title = root.activeWindow.title || "";
++            const appName = root.displayAppName;
++            const title = root.displayTitle;
+             return appName + (title ? " • " + title : "");
+         }
+     }
