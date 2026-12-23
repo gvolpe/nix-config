@@ -7,6 +7,12 @@
   "frameEnabled": false,
   "screenPreferences": {
     "wallpaper": [],
+    "osd": [
+      {
+        "name": "DP-1",
+        "model": "MAG321CURV"
+      }
+    ],
     "notifications": [
       {
         "name": "DP-1",
@@ -190,7 +196,7 @@
       "hideOnFullscreen": false,
       "scrollEnabled": true,
       "scrollXBehavior": "focusWindow",
-      "scrollYBehavior": "workspace",
+      "scrollYBehavior": "volume",
       "scrollBrightnessStep": 5,
       "scrollExtendToEdge": true,
       "avoidNotch": true,
@@ -790,5 +796,8 @@
   "fontWeight": 500,
   "fontScale": 1.1,
   "displayFontFamily": "DM Serif Display",
-  "monoFontFamily": "Fira Code"
+  "monoFontFamily": "Fira Code",
+  "osdVolumeEnabled": true,
+  "osdDoNotDisturbEnabled": false,
+  "osdPosition": 4
 }

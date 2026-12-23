@@ -98,13 +98,13 @@ url = "gh:gvolpe/dots"
 url = "gh:duxlabs-dev/dux-shell/stable"
 follows = { nixpkgs="nixpkgs" }
 
-[inputs.desktop.dux-island]
-#url = "local:dux-island"
-url = "tg:gvolpe.com/dux-island"
-
 [inputs.desktop.dux-plugin-registry]
 url = "gh:duxlabs-dev/dux-plugin-registry"
 follows = { nixpkgs="nixpkgs" }
+
+[inputs.desktop.sunix-dux-island]
+#url = "local:sunix-dux-island"
+url = "tg:gvolpe.com/sunix-dux-island"
 
 [inputs.desktop.fish-bobthefish-theme]
 url = "gh:gvolpe/theme-bobthefish"

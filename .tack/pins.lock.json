@@ -4,7 +4,6 @@
     "determinate-nix": "https://flakehub.com/f/DeterminateSystems/nix-src/*",
     "dots": "github:gvolpe/dots",
     "dux": "github:duxlabs-dev/dux-shell/stable",
-    "dux-island": "git+https://tangled.org/gvolpe.com/dux-island",
     "dux-plugin-registry": "github:duxlabs-dev/dux-plugin-registry",
     "fish-bobthefish-theme": "github:gvolpe/theme-bobthefish",
     "fish-keytool-completions": "github:ckipp01/keytool-fish-completions",
@@ -36,6 +35,7 @@
     "skwd-wall": "github:liixini/skwd-wall/nix",
     "snitch": "github:karol-broda/snitch",
     "sunix": "git+https://tangled.org/gvolpe.com/sunix",
+    "sunix-dux-island": "git+https://tangled.org/gvolpe.com/sunix-dux-island",
     "syncrain": "github:Atyzze/syncrain",
     "systems": "github:nix-systems/x86_64-linux",
     "tack": "github:manic-systems/tack",
@@ -77,14 +77,6 @@
     "narHash": "sha256-fZ/ghRDW7DhYP9y4jI8hvlNP8E4q0AAnp2XG+VDycrc=",
     "lastModified": 1797622960,
     "public": true
-  },
-  "dux-island": {
-    "type": "git",
-    "url": "https://tangled.org/gvolpe.com/dux-island",
-    "ref": "HEAD",
-    "rev": "62149695f358ba5f1473a3c818e2d2f0c64c9a57",
-    "narHash": "sha256-+AgTdAZMb7YV4anIAkM9pMJPTfZXS9spii0QCXu0DMA=",
-    "lastModified": 1798021186
   },
   "dux-plugin-registry": {
     "type": "github",
@@ -385,6 +377,14 @@
     "rev": "6155adc22aa5bc398a4bab1208429e479c1b311e",
     "narHash": "sha256-0nP/GP06kBUjiQ3Zh9YwSFHQ0FtSwpRToIwhtGNdAQA=",
     "lastModified": 1798021367
+  },
+  "sunix-dux-island": {
+    "type": "git",
+    "url": "https://tangled.org/gvolpe.com/sunix-dux-island",
+    "ref": "HEAD",
+    "rev": "d69440d79dda0bc9e670a5e41f7d481063c1a185",
+    "narHash": "sha256-9YONI1gZ67Len++JX6cMxI3iW2pBvTTRyIxC7jak2Yc=",
+    "lastModified": 1798034209
   },
   "syncrain": {
     "type": "github",

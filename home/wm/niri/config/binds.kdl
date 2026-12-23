@@ -75,6 +75,7 @@ binds {
     Mod+O repeat=false { toggle-overview; }
 
     Mod+N repeat=false hotkey-overlay-title="Open Notifications Panel" { spawn-sh "dms ipc call notifications toggle"; }
+    Mod+Shift+N repeat=false hotkey-overlay-title="Clear All Notifications" { spawn-sh "dms ipc call notifications clearAll"; }
     //Mod+N repeat=false hotkey-overlay-title="Open Notifications Center Panel" { spawn-sh "swaync-client -t -sw"; }
 
     Mod+Ctrl+Q hotkey-overlay-title="Kill unresponsive window" {

@@ -10,7 +10,7 @@
     wf-recorder # required by quickCapture for standard recording
   ];
 
-  programs.dux-island.enable = true;
+  programs.sunix-dux-island.enable = true;
 
   # programs.dux-shell soon...
   programs.dank-material-shell = {
