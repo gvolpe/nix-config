@@ -2,7 +2,7 @@
 # scheme rest expands rest into {path}
 [shorturls]
 channel = "https://channels.nixos.org/{path}/nixexprs.tar.zst"
-local   = "git+file:///home/gvolpe/workspace/{path}"
+local   = "path:/home/gvolpe/workspace/{path}"
 fh      = "https://flakehub.com/f/{path}"
 gh      = "github:{path}"
 gl      = "gitlab:{path}"
@@ -99,6 +99,7 @@ url = "gh:duxlabs-dev/dux-shell/stable"
 follows = { nixpkgs="nixpkgs" }
 
 [inputs.desktop.dux-island]
+#url = "local:dux-island"
 url = "tg:gvolpe.com/dux-island"
 
 [inputs.desktop.dux-plugin-registry]
@@ -151,7 +152,7 @@ dir = "pkgs/firefox-addons"
 follows = { nixpkgs="nixpkgs" }
 
 [inputs.desktop.sunix]
-url = "gh:gvolpe/sunix"
+url = "tg:gvolpe.com/sunix"
 follows = { nixpkgs="nixpkgs" }
 
 [inputs.desktop.waycal]

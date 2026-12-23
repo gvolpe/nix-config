@@ -6,7 +6,13 @@
   "connectedFrameBarStyleBackups": {},
   "frameEnabled": false,
   "screenPreferences": {
-    "wallpaper": []
+    "wallpaper": [],
+    "notifications": [
+      {
+        "name": "DP-1",
+        "model": "MAG321CURV"
+      }
+    ]
   },
   "blurredWallpaperLayer": false,
   "workspaceNameIcons": {

@@ -35,7 +35,7 @@
     "rycee-nurpkgs": "gitlab:rycee/nur-expressions",
     "skwd-wall": "github:liixini/skwd-wall/nix",
     "snitch": "github:karol-broda/snitch",
-    "sunix": "github:gvolpe/sunix",
+    "sunix": "git+https://tangled.org/gvolpe.com/sunix",
     "syncrain": "github:Atyzze/syncrain",
     "systems": "github:nix-systems/x86_64-linux",
     "tack": "github:manic-systems/tack",
@@ -82,9 +82,9 @@
     "type": "git",
     "url": "https://tangled.org/gvolpe.com/dux-island",
     "ref": "HEAD",
-    "rev": "c4c9aafe509d0f83b1ac384ceb2792c31cd2ab53",
-    "narHash": "sha256-nqKvwROc/i3EngmreaIif9Wk3+6MQxjV8vP5PoaGMYA=",
-    "lastModified": 1797962414
+    "rev": "62149695f358ba5f1473a3c818e2d2f0c64c9a57",
+    "narHash": "sha256-+AgTdAZMb7YV4anIAkM9pMJPTfZXS9spii0QCXu0DMA=",
+    "lastModified": 1798021186
   },
   "dux-plugin-registry": {
     "type": "github",
@@ -379,13 +379,12 @@
     "public": true
   },
   "sunix": {
-    "type": "github",
-    "owner": "gvolpe",
-    "repo": "sunix",
-    "rev": "406fef5dd9ca4a0373d3458f30cba7ecc679a89b",
-    "narHash": "sha256-tGDuzlLgBuzxN3RKU9BrW5BIvHRyMeFdUJRmUsbO7/8=",
-    "lastModified": 1797975185,
-    "public": true
+    "type": "git",
+    "url": "https://tangled.org/gvolpe.com/sunix",
+    "ref": "HEAD",
+    "rev": "6155adc22aa5bc398a4bab1208429e479c1b311e",
+    "narHash": "sha256-0nP/GP06kBUjiQ3Zh9YwSFHQ0FtSwpRToIwhtGNdAQA=",
+    "lastModified": 1798021367
   },
   "syncrain": {
     "type": "github",
