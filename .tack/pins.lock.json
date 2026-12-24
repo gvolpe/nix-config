@@ -382,9 +382,9 @@
     "type": "git",
     "url": "https://tangled.org/gvolpe.com/sunix-dux-island",
     "ref": "HEAD",
-    "rev": "ab1c5a8e8ae9405caf68872574b16f63fdb984fd",
-    "narHash": "sha256-10VFOJMW5qjl8MHwEb+jvteKwqArEtptT4DP7HytEoc=",
-    "lastModified": 1798044165
+    "rev": "531119ffc0afa5431957f65831d5d94f0f45b079",
+    "narHash": "sha256-7cHN5CxXnopq5g7zNT/uqevjth/spwW3Td6dspZeTA4=",
+    "lastModified": 1798101544
   },
   "syncrain": {
     "type": "github",

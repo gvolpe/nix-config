@@ -100,9 +100,13 @@ let
     };
 
     sources = {
-      dux-catppuccin = "${inputs.dux-plugin-registry}/themes/catppuccin";
       inherit (inputs) _meta determinate-nix gh-md-toc metals-zed nord-tmux
       nirimation niri-shaders tree-sitter-scala pedantix waycal;
+    };
+
+    dux-themes = {
+      astralJourney = "${inputs.dux-plugin-registry}/themes/astral-journey";
+      catppuccin = "${inputs.dux-plugin-registry}/themes/catppuccin";
     };
   };
 in

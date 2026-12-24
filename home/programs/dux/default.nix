@@ -34,16 +34,13 @@
       enable = true;
       restartIfChanged = true;
     };
+    themes = {
+      inherit (pkgs.dux-themes) astralJourney catppuccin;
+    };
   };
 
   xdg.configFile."dms/settings.json".source =
     config.dotfiles.make ./settings.json;
-
-  # dms://theme/install/catppuccin?flavor=mocha&accent=mauve
-  xdg.configFile."dms/themes/catppuccin" = {
-    source = pkgs.sources.dux-catppuccin;
-    recursive = true;
-  };
 
   # USB Manager 1.2.0 still resolves helpers under dux's old config directory
   xdg.configFile."dms/plugins/usbManager".source = lib.mkForce (
