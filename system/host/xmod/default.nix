@@ -15,6 +15,8 @@ in
     sharedModules = [
       inputs.agenix.homeManagerModules.default
       inputs.dots.homeModules.default
+      inputs.dux.homeModules.dank-material-shell
+      inputs.dux-plugin-registry.homeModules.default
       inputs.nix-index.homeModules.default
       ({ nix.registry.nixpkgs.flake = inputs.nixpkgs; })
       (import ../../../home/dotfiles.nix { mutable = false; })
