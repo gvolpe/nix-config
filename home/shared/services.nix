@@ -19,6 +19,5 @@ let
 in
 [
   ../services/gpg-agent
-  ../services/udiskie
   more
 ]

@@ -5,6 +5,7 @@ set +x
 
 build_args=()
 if [[ ${2:-} == "local" ]]; then
+  build_args+=(--impure) # tack requires it when using local paths
   build_args+=(--override-input nix-config "git+file:///home/gvolpe/workspace/nix-config")
 fi
 

@@ -13,6 +13,7 @@
   ];
 
   programs.sunix-dux-island.enable = true;
+  services.duxkie.enable = true;
 
   # programs.dux-shell soon...
   programs.dank-material-shell = {

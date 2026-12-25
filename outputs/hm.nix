@@ -23,6 +23,7 @@ let
     inherit hidpi mut;
     mods = modules ++ [
       inputs.dux.homeModules.dank-material-shell
+      inputs.duxkie.homeModules.default
       inputs.dux-plugin-registry.homeModules.default
       inputs.sunix.homeModules.default
       inputs.sunix-dux-island.homeModules.default

@@ -102,6 +102,10 @@ follows = { nixpkgs="nixpkgs" }
 url = "gh:duxlabs-dev/dux-plugin-registry"
 follows = { nixpkgs="nixpkgs" }
 
+[inputs.desktop.duxkie]
+#url = "local:duxkie"
+url = "tg:gvolpe.com/duxkie"
+
 [inputs.desktop.sunix-dux-island]
 #url = "local:sunix-dux-island"
 url = "tg:gvolpe.com/sunix-dux-island"
@@ -167,7 +171,7 @@ follows = { nixpkgs="nixpkgs" }
 [groups.neovim]
 
 [inputs.neovim.mnw-flake]
-url = "gh:gvolpe/mnw-flake"
+url = "tg:gvolpe.com/mnw-flake"
 #url = "local:mnw-flake"
 follows = { nixpkgs="nixpkgs", tree-sitter-scala="tree-sitter-scala" }
 

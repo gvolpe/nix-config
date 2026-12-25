@@ -23,7 +23,6 @@ let
   audioPkgs = with pkgs; [
     glava # audio visualizer
     paprefs # pulseaudio preferences
-    pasystray # pulseaudio systray
     pavucontrol # pulseaudio volume control
     pear-desktop # youtube music with mpris support
     playerctl # music player controller
@@ -56,7 +55,6 @@ let
     mpvpaper # video as wallpapers
     mpvpaper-toggle # toggle video wallpaper
     nemo-ext # file manager with extensions
-    networkmanagerapplet # network manager systray app
     nfsm # niri fullscreen manager daemon
     nfsm-cli # niri fullscreen manager client
     niri-scratchpad # niri scratchpad support

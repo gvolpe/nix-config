@@ -5,6 +5,7 @@
     "dots": "github:gvolpe/dots",
     "dux": "github:duxlabs-dev/dux-shell/stable",
     "dux-plugin-registry": "github:duxlabs-dev/dux-plugin-registry",
+    "duxkie": "git+https://tangled.org/gvolpe.com/duxkie",
     "fish-bobthefish-theme": "github:gvolpe/theme-bobthefish",
     "fish-keytool-completions": "github:ckipp01/keytool-fish-completions",
     "flake-parts": "github:hercules-ci/flake-parts",
@@ -15,7 +16,7 @@
     "home-manager": "github:nix-community/home-manager",
     "latchshot": "github:so1ve/latchshot",
     "metals-zed": "github:scalameta/metals-zed",
-    "mnw-flake": "github:gvolpe/mnw-flake",
+    "mnw-flake": "git+https://tangled.org/gvolpe.com/mnw-flake",
     "nfsm-flake": "github:gvolpe/nfsm",
     "niri": "github:niri-wm/niri",
     "niri-scratchpad-flake": "github:gvolpe/niri-scratchpad",
@@ -86,6 +87,14 @@
     "narHash": "sha256-w+fmuFV3YJ8eU90T6l0UEY2x1A8zSCGo/DD6cSJd1ck=",
     "lastModified": 1797915485,
     "public": true
+  },
+  "duxkie": {
+    "type": "git",
+    "url": "https://tangled.org/gvolpe.com/duxkie",
+    "ref": "HEAD",
+    "rev": "bdaf0685098b911331f075204336fa7cee5f44d1",
+    "narHash": "sha256-oqerLDhuYAl8RISRLp7mYJGGMPQENkcVG9c7sAVSEeA=",
+    "lastModified": 1798214953
   },
   "fish-bobthefish-theme": {
     "type": "github",
@@ -191,13 +200,12 @@
     "public": true
   },
   "mnw-flake": {
-    "type": "github",
-    "owner": "gvolpe",
-    "repo": "mnw-flake",
-    "rev": "dce95f4aaa1841990c55074c42af047f69eb542f",
-    "narHash": "sha256-4V5QjlZLOUp52ArcWDW2IxawUr5CQjRK50SUfbraR3w=",
-    "lastModified": 1795188916,
-    "public": true
+    "type": "git",
+    "url": "https://tangled.org/gvolpe.com/mnw-flake",
+    "ref": "HEAD",
+    "rev": "4c3a9755ffcb8b1073fc73aa6f8128cc660f2814",
+    "narHash": "sha256-FSkQGI6yY3FCsx618BWeBK4NQMcF+2xExPAtnvLHNAM=",
+    "lastModified": 1798210051
   },
   "nfsm-flake": {
     "type": "github",
