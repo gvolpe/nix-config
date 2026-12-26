@@ -92,9 +92,9 @@
     "type": "git",
     "url": "https://tangled.org/gvolpe.com/duxkie",
     "ref": "HEAD",
-    "rev": "bdaf0685098b911331f075204336fa7cee5f44d1",
-    "narHash": "sha256-oqerLDhuYAl8RISRLp7mYJGGMPQENkcVG9c7sAVSEeA=",
-    "lastModified": 1798214953
+    "rev": "067bc0f0633a808698bfcdb030e907c89cb5cf0c",
+    "narHash": "sha256-fc79LaZmm9NsPFvdlTjA+K7e6O0r2iraYcswVTiGYfU=",
+    "lastModified": 1798290006
   },
   "fish-bobthefish-theme": {
     "type": "github",

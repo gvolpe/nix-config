@@ -1,4 +1,4 @@
-{ config, lib, pkgs, ... }:
+{ config, pkgs, ... }:
 
 {
   imports = [ ./neovim-title.nix ];
@@ -13,7 +13,6 @@
   ];
 
   programs.sunix-dux-island.enable = true;
-  services.duxkie.enable = true;
 
   # programs.dux-shell soon...
   programs.dank-material-shell = {
@@ -21,6 +20,10 @@
     managePluginSettings = true;
     plugins = {
       amdGpuMonitor.enable = true;
+      duxkie = {
+        enable = true;
+        src = "${config.services.duxkie.pluginPackage}/share/duxkie";
+      };
       emojiPicker.enable = true;
       nowPlaying.src = ./plugins/now-playing;
       quickCapture.enable = true;
@@ -29,7 +32,6 @@
         settings.visualizerEnabled = false;
       };
       smartTimer.enable = true;
-      usbManager.enable = true;
     };
     systemd = {
       enable = true;
@@ -40,16 +42,16 @@
     };
   };
 
+  services.duxkie = {
+    enable = true;
+    installPlugin = false;
+    settings = {
+      automount = true;
+      mountAtStartup = true;
+      notifications = false;
+    };
+  };
+
   xdg.configFile."dms/settings.json".source =
     config.dotfiles.make ./settings.json;
-
-  # USB Manager 1.2.0 still resolves helpers under dux's old config directory
-  xdg.configFile."dms/plugins/usbManager".source = lib.mkForce (
-    config.programs.dank-material-shell.plugins.usbManager.src.overrideAttrs (old: {
-      installPhase = old.installPhase + ''
-        substituteInPlace "$out/USBManagerService.qml" \
-          --replace-fail '.config/DankMaterialShell/plugins' '.config/dms/plugins'
-      '';
-    })
-  );
 }
