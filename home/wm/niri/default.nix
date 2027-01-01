@@ -104,7 +104,6 @@ in
     ../../programs/jujutsu
     ../../programs/kitty
     ../../programs/sunix
-    ../../programs/waypaper
     ../../programs/wl-party
     ../../programs/yazi
     ../../services/swayidle

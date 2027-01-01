@@ -28,6 +28,12 @@ let
     inherit (inputs.rycee-nurpkgs.lib.${system}) buildFirefoxXpiAddon;
     inherit (f.nur.repos.rycee) firefox-addons;
 
+    # Match the source metadata required by pythonMetadataCheckPhase.
+    mimeo = p.mimeo.overrideAttrs {
+      version = "2023.4.10.20.9.37";
+      __intentionallyOverridingVersion = true;
+    };
+
     # https://github.com/NixOS/nixpkgs/pull/498572
     helium =
       let
