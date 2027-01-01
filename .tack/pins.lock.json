@@ -203,9 +203,9 @@
     "type": "git",
     "url": "https://tangled.org/gvolpe.com/mnw-flake",
     "ref": "HEAD",
-    "rev": "4c3a9755ffcb8b1073fc73aa6f8128cc660f2814",
-    "narHash": "sha256-FSkQGI6yY3FCsx618BWeBK4NQMcF+2xExPAtnvLHNAM=",
-    "lastModified": 1798210051
+    "rev": "d8b8ab869488a023bc09317591888c8585d3e430",
+    "narHash": "sha256-20rWkeEca9+yaXTtSUlBHkuTqhUnEBRg+GZ+QsrrZPU=",
+    "lastModified": 1798704980
   },
   "nfsm-flake": {
     "type": "github",
