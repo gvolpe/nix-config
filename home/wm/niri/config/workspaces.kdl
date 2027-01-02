@@ -1,4 +1,5 @@
 workspace "web" {
+  open-on-output "DP-1"
   layout {
     focus-ring {
         width 3
@@ -8,6 +9,7 @@ workspace "web" {
 }
 
 workspace "nix" {
+  open-on-output "DP-1"
   layout {
     focus-ring {
         width 3
@@ -17,6 +19,7 @@ workspace "nix" {
 }
 
 workspace "dev" {
+  open-on-output "DP-1"
   layout {
     focus-ring {
         width 3
@@ -26,6 +29,7 @@ workspace "dev" {
 }
 
 workspace "chat" {
+  open-on-output "DP-1"
   layout {
     focus-ring {
         width 3
@@ -35,6 +39,7 @@ workspace "chat" {
 }
 
 workspace "work" {
+  open-on-output "DP-1"
   layout {
     focus-ring {
         width 3
@@ -44,6 +49,7 @@ workspace "work" {
 }
 
 workspace "mon" {
+  open-on-output "DP-1"
   layout {
     focus-ring {
         width 3
@@ -52,4 +58,6 @@ workspace "mon" {
   }
 }
 
-workspace "scratch"
+workspace "scratch" {
+  open-on-output "DP-1"
+}

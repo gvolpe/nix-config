@@ -2,7 +2,7 @@
   "dmsWindowsFloatingSeeded": [
     "niri"
   ],
-  "configVersion": 52,
+  "configVersion": 55,
   "connectedFrameBarStyleBackups": {},
   "frameEnabled": false,
   "screenPreferences": {
@@ -168,7 +168,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
-      "batteryColorMode": "lowcharging",
+      "batteryColorMode": "theme",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -368,7 +368,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
-      "batteryColorMode": "lowcharging",
+      "batteryColorMode": "theme",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,

@@ -13,6 +13,7 @@ layout {
     //   together with the previously focused column.
     center-focused-column "on-overflow"
     background-color "transparent"
+    fullscreen-backdrop-color "transparent"
 
     always-center-single-column
 

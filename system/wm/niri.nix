@@ -47,9 +47,6 @@ in
   };
 
   services = {
-    # Bluetooth manager
-    blueman.enable = true;
-
     # GTK theme config
     dbus = {
       enable = true;
